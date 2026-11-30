@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-labelledby="ch-title ch-desc">
+  <title id="ch-title">GitHub Statistics &amp; Activity</title>
+  <desc id="ch-desc">Section header for GitHub profile metrics, contribution streak, and activity overview.</desc>
+  <defs>
+    <linearGradient id="ch-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060f1f"/>
+      <stop offset="100%" stop-color="#112344"/>
+    </linearGradient>
+    <linearGradient id="ch-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <pattern id="ch-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#60a5fa" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="140" rx="16" fill="url(#ch-bg)" stroke="#1e3a5f" stroke-width="1"/>
+  <rect width="1200" height="140" rx="16" fill="url(#ch-grid)"/>
+  <rect x="44" y="32" width="5" height="76" rx="2.5" fill="url(#ch-bar)"/>
+  <g font-family="Inter,-apple-system,'Segoe UI',Roboto,sans-serif">
+    <text x="68" y="54" fill="#a78bfa" font-family="Consolas,'Courier New',monospace" font-size="13" font-weight="700" letter-spacing="2.5">04 // METRICS &amp; MOMENTUM</text>
+    <text x="68" y="88" fill="#f8fafc" font-size="30" font-weight="700">GitHub Statistics &amp; Contribution Activity</text>
+    <text x="68" y="112" fill="#94a3b8" font-size="14">Live telemetry from public GitHub activity, languages, and commit streaks</text>
+  </g>
+  <g fill="url(#ch-bar)" opacity="0.55">
+    <rect x="1060" y="82" width="12" height="24" rx="3"/>
+    <rect x="1078" y="64" width="12" height="42" rx="3"/>
+    <rect x="1096" y="48" width="12" height="58" rx="3"/>
+    <rect x="1114" y="70" width="12" height="36" rx="3"/>
+  </g>
+</svg>
