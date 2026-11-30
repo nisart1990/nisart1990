@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="320" viewBox="0 0 380 320" role="img" aria-labelledby="pk-title pk-desc">
+  <title id="pk-title">Portfolio Focus &amp; Domains</title>
+  <desc id="pk-desc">Frosted glass card highlighting Nisarahmed Yaragudi's software development focus areas.</desc>
+  <defs>
+    <linearGradient id="pk-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17202e"/>
+      <stop offset="100%" stop-color="#0f1724"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="378" height="318" rx="18" fill="url(#pk-bg)" stroke="#334155" stroke-opacity="0.8" stroke-width="1.5"/>
+
+  <g font-family="Inter,-apple-system,'Segoe UI',Roboto,sans-serif">
+    <text x="28" y="42" fill="#94a3b8" font-size="11" font-weight="700" letter-spacing="1.8">PORTFOLIO FOCUS</text>
+    <text x="28" y="76" fill="#f8fafc" font-size="26" font-weight="700">Frosted Bento</text>
+    <text x="28" y="102" fill="#cbd5e1" font-size="13">Practical software for business</text>
+    <text x="28" y="120" fill="#cbd5e1" font-size="13">operations &amp; education systems.</text>
+
+    <!-- Pill rows matching reference sidebar -->
+    <rect x="28" y="144" width="324" height="32" rx="8" fill="#0b1322" stroke="#273549" stroke-width="1"/>
+    <text x="44" y="165" fill="#38bdf8" font-size="13">✦</text>
+    <text x="64" y="165" fill="#e2e8f0" font-size="13" font-weight="500">Billing, Inventory &amp; ERP Systems</text>
+
+    <rect x="28" y="184" width="324" height="32" rx="8" fill="#0b1322" stroke="#273549" stroke-width="1"/>
+    <text x="44" y="205" fill="#38bdf8" font-size="13">✦</text>
+    <text x="64" y="205" fill="#e2e8f0" font-size="13" font-weight="500">School &amp; Education Platforms</text>
+
+    <rect x="28" y="224" width="324" height="32" rx="8" fill="#0b1322" stroke="#273549" stroke-width="1"/>
+    <text x="44" y="245" fill="#38bdf8" font-size="13">✦</text>
+    <text x="64" y="245" fill="#e2e8f0" font-size="13" font-weight="500">Web &amp; Desktop Applications</text>
+
+    <rect x="28" y="264" width="324" height="32" rx="8" fill="#0b1322" stroke="#273549" stroke-width="1"/>
+    <text x="44" y="285" fill="#38bdf8" font-size="13">✦</text>
+    <text x="64" y="285" fill="#e2e8f0" font-size="13" font-weight="500">Automation, Security &amp; AI Tools</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-labelledby="ph-title ph-desc">
+  <title id="ph-title">Featured Projects</title>
+  <desc id="ph-desc">Section header for featured public repositories on GitHub.</desc>
+  <defs>
+    <linearGradient id="ph-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060f1f"/>
+      <stop offset="100%" stop-color="#112344"/>
+    </linearGradient>
+    <linearGradient id="ph-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <pattern id="ph-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#60a5fa" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="140" rx="16" fill="url(#ph-bg)" stroke="#1e3a5f" stroke-width="1"/>
+  <rect width="1200" height="140" rx="16" fill="url(#ph-grid)"/>
+  <rect x="44" y="32" width="5" height="76" rx="2.5" fill="url(#ph-bar)"/>
+  <g font-family="Inter,-apple-system,'Segoe UI',Roboto,sans-serif">
+    <text x="68" y="54" fill="#67e8f9" font-family="Consolas,'Courier New',monospace" font-size="13" font-weight="700" letter-spacing="2.5">03 // PUBLIC REPOSITORIES</text>
+    <text x="68" y="88" fill="#f8fafc" font-size="30" font-weight="700">Featured Projects &amp; Codebases</text>
+    <text x="68" y="112" fill="#94a3b8" font-size="14">Verified public repositories maintained under github.com/nisart1990</text>
+  </g>
+  <g fill="none" stroke="url(#ph-bar)" stroke-width="1.5" opacity="0.5">
+    <polygon points="1095,38 1130,58 1130,98 1095,118 1060,98 1060,58"/>
+    <circle cx="1095" cy="78" r="10" fill="#22d3ee" fill-opacity="0.25"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="175" viewBox="0 0 580 175" role="img" aria-labelledby="rm-title rm-desc">
+  <title id="rm-title">MasterLaravel — Public Repository</title>
+  <desc id="rm-desc">Frosted glass repository card for nisart1990/MasterLaravel.</desc>
+  <defs>
+    <linearGradient id="rm-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17202e"/>
+      <stop offset="100%" stop-color="#0f1724"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="578" height="173" rx="16" fill="url(#rm-bg)" stroke="#334155" stroke-opacity="0.8" stroke-width="1.5"/>
+  <g font-family="Inter,-apple-system,'Segoe UI',Roboto,sans-serif">
+    <text x="26" y="42" fill="#f8fafc" font-size="18" font-weight="700">MasterLaravel</text>
+    <rect x="494" y="23" width="60" height="24" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+    <text x="524" y="39" text-anchor="middle" fill="#cbd5e1" font-size="11" font-weight="600">Public</text>
+
+    <text x="26" y="76" fill="#94a3b8" font-size="13.5">Master app developed in Laravel — project documentation,</text>
+    <text x="26" y="96" fill="#94a3b8" font-size="13.5">architecture baseline, and environment setup workflows.</text>
+
+    <circle cx="32" cy="142" r="5" fill="#ff2d20"/>
+    <text x="45" y="146" fill="#cbd5e1" font-size="13" font-weight="500">Laravel / PHP</text>
+
+    <text x="554" y="146" text-anchor="end" fill="#94a3b8" font-size="12.5">★ 0  ·  ⑂ 0  ·  main</text>
+  </g>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="320" viewBox="0 0 780 320" role="img" aria-labelledby="pc-title pc-desc">
+  <title id="pc-title">Nisarahmed Yaragudi — Persona Card</title>
+  <desc id="pc-desc">Frosted glass persona card for Nisarahmed Yaragudi (@nisart1990), Software Developer.</desc>
+  <defs>
+    <linearGradient id="pc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1322"/>
+      <stop offset="55%" stop-color="#111d33"/>
+      <stop offset="100%" stop-color="#162844"/>
+    </linearGradient>
+    <linearGradient id="pc-avatar-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2342"/>
+      <stop offset="100%" stop-color="#081224"/>
+    </linearGradient>
+    <linearGradient id="pc-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <filter id="pc-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Frosted Card -->
+  <rect x="1" y="1" width="778" height="318" rx="18" fill="url(#pc-bg)" stroke="#334155" stroke-opacity="0.8" stroke-width="1.5"/>
+  <circle cx="660" cy="60" r="110" fill="#2563eb" opacity="0.18" filter="url(#pc-blur)"/>
+  <circle cx="220" cy="280" r="95" fill="#06b6d4" opacity="0.14" filter="url(#pc-blur)"/>
+
+  <!-- Subtle Dot Matrix Signal Pattern (bottom-left like reference) -->
+  <g fill="#38bdf8" opacity="0.35">
+    <circle cx="42" cy="272" r="2"/><circle cx="54" cy="272" r="2"/><circle cx="66" cy="272" r="2"/><circle cx="78" cy="272" r="2"/><circle cx="90" cy="272" r="2" opacity="0.6"/><circle cx="102" cy="272" r="2"/><circle cx="114" cy="272" r="2" opacity="0.4"/><circle cx="126" cy="272" r="2"/><circle cx="138" cy="272" r="2" opacity="0.7"/><circle cx="150" cy="272" r="2"/><circle cx="162" cy="272" r="2" opacity="0.5"/><circle cx="174" cy="272" r="2"/><circle cx="186" cy="272" r="2" opacity="0.3"/>
+    <circle cx="42" cy="284" r="2" opacity="0.5"/><circle cx="54" cy="284" r="2"/><circle cx="66" cy="284" r="2" opacity="0.8"/><circle cx="78" cy="284" r="2"/><circle cx="90" cy="284" r="2"/><circle cx="102" cy="284" r="2" opacity="0.4"/><circle cx="114" cy="284" r="2"/><circle cx="126" cy="284" r="2" opacity="0.6"/><circle cx="138" cy="284" r="2"/><circle cx="150" cy="284" r="2" opacity="0.3"/><circle cx="162" cy="284" r="2"/><circle cx="174" cy="284" r="2" opacity="0.7"/>
+    <circle cx="42" cy="296" r="2"/><circle cx="54" cy="296" r="2" opacity="0.4"/><circle cx="66" cy="296" r="2"/><circle cx="78" cy="296" r="2" opacity="0.7"/><circle cx="90" cy="296" r="2" opacity="0.5"/><circle cx="102" cy="296" r="2"/><circle cx="114" cy="296" r="2" opacity="0.8"/><circle cx="126" cy="296" r="2"/><circle cx="138" cy="296" r="2" opacity="0.4"/><circle cx="150" cy="296" r="2"/>
+  </g>
+
+  <!-- Left Inset Avatar/Monogram Frame -->
+  <rect x="36" y="36" width="168" height="206" rx="14" fill="url(#pc-avatar-bg)" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1.5"/>
+  <circle cx="120" cy="124" r="52" fill="#0f294a" stroke="url(#pc-accent)" stroke-width="2.5"/>
+  <text x="120" y="138" text-anchor="middle" fill="#f8fafc" font-family="Inter,-apple-system,'Segoe UI',sans-serif" font-size="38" font-weight="700" letter-spacing="1">NY</text>
+  <rect x="48" y="212" width="58" height="20" rx="6" fill="#0f172a" fill-opacity="0.85" stroke="#334155" stroke-width="1"/>
+  <text x="77" y="226" text-anchor="middle" fill="#94a3b8" font-family="Consolas,'Courier New',monospace" font-size="10" font-weight="700" letter-spacing="1">SIGNAL</text>
+
+  <!-- Right Identity & Details -->
+  <g font-family="Inter,-apple-system,'Segoe UI',Roboto,sans-serif">
+    <rect x="236" y="38" width="106" height="22" rx="11" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <text x="289" y="53" text-anchor="middle" fill="#94a3b8" font-size="10" font-weight="700" letter-spacing="1.2">PERSONA CARD</text>
+
+    <text x="236" y="96" fill="#f8fafc" font-size="34" font-weight="700">Nisarahmed Yaragudi</text>
+    <text x="236" y="124" fill="#38bdf8" font-size="15" font-weight="600">@nisart1990 · SaaS &amp; Business Applications</text>
+    <text x="236" y="154" fill="#cbd5e1" font-size="13.5">Building practical software solutions that simplify business operations.</text>
+
+    <!-- Tech Pills -->
+    <g font-size="11.5" font-weight="600">
+      <rect x="236" y="174" width="66" height="26" rx="13" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <circle cx="250" cy="187" r="3.5" fill="#777bb4"/>
+      <text x="260" y="191" fill="#e2e8f0">PHP</text>
+
+      <rect x="310" y="174" width="84" height="26" rx="13" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <circle cx="324" cy="187" r="3.5" fill="#ff2d20"/>
+      <text x="334" y="191" fill="#e2e8f0">Laravel</text>
+
+      <rect x="402" y="174" width="76" height="26" rx="13" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <circle cx="416" cy="187" r="3.5" fill="#61dafb"/>
+      <text x="426" y="191" fill="#e2e8f0">React</text>
+
+      <rect x="486" y="174" width="84" height="26" rx="13" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <circle cx="500" cy="187" r="3.5" fill="#f8fafc"/>
+      <text x="510" y="191" fill="#e2e8f0">Next.js</text>
+
+      <rect x="578" y="174" width="82" height="26" rx="13" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+      <circle cx="592" cy="187" r="3.5" fill="#4479a1"/>
+      <text x="602" y="191" fill="#e2e8f0">MySQL</text>
+    </g>
+
+    <!-- Bottom Stats Row -->
+    <text x="236" y="242" fill="#94a3b8" font-size="10.5" font-weight="700" letter-spacing="1.2">PUBLIC REPOS</text>
+    <text x="236" y="268" fill="#f8fafc" font-size="24" font-weight="700">1</text>
+
+    <text x="366" y="242" fill="#94a3b8" font-size="10.5" font-weight="700" letter-spacing="1.2">PRIMARY STACK</text>
+    <text x="366" y="268" fill="#f8fafc" font-size="22" font-weight="700">Laravel · JS</text>
+
+    <text x="546" y="242" fill="#94a3b8" font-size="10.5" font-weight="700" letter-spacing="1.2">FOCUS</text>
+    <text x="546" y="268" fill="#38bdf8" font-size="22" font-weight="700">SaaS &amp; ERP</text>
+  </g>
+</svg>
